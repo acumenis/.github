@@ -16,4 +16,4 @@ Acumenis is an independent Australian cyber security consultancy, founded in 201
 
 ## Get in touch
 
-Most of our public work lives at [acumenis.com.au](https://www.acumenis.com.au). If you'd like to talk about a project, the [contact page](https://www.acumenis.com.au/contact) is the easiest way to reach us.# .github
+Most of our public work lives at [acumenis.com.au](https://www.acumenis.com.au). If you'd like to talk about a project, the [contact page](https://www.acumenis.com.au/contact) is the easiest way to reach us.
